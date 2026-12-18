@@ -1,0 +1,37 @@
+{
+    "format": "cadcraft-edition",
+    "version": 1,
+    "app": "detailcraft",
+    "name": "DetailCraft",
+    "edition": "browser",
+    "release": "0.15.1",
+    "semver": "0.15.1",
+    "tag": "detailcraft-v0.15.1",
+    "zip": "detailcraft-browser-edition-v0.15.1.zip",
+    "packed_at": "2026-12-17T19:07:17Z",
+    "from": {
+        "build": "0.15.1",
+        "released_at": "2026-12-17 18:12 UTC",
+        "git": "dcbd4a1f26 (dev had uncommitted changes)"
+    },
+    "license": "Apache-2.0",
+    "libs": {
+        "cpython-wasi": "3.14.7",
+        "noble-ciphers": "2.4.0",
+        "noble-curves": "2.4.0",
+        "noble-hashes": "2.4.0",
+        "three": "0.186.1",
+        "wasmoon": "1.16.0",
+        "bootstrap": "5.3.8",
+        "bootstrap-icons": "1.13.2",
+        "archivo": "5.2.8",
+        "noto-sans-lao": "5.3.0"
+    },
+    "changes_to_copied_files": [
+        "help text left out of the edition (asked from the site when opened): 555 files, 118.8 MB",
+        "Library URLs written as /assets/vendor/<lib>/current/ are pinned to the versions listed in release.json."
+    ],
+    "files": 1048,
+    "bytes_before_this_file": 33025970,
+    "notes": "CadCraft 0.15.1"
+}
